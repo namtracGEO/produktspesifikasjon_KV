@@ -1,6 +1,6 @@
 ---
 title: "Vannstandsdata og vannstandsinformasjon"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -33,8 +33,8 @@ Norskekysten, Svalbard
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 03.12.2025<br>
-> **Endret dato:** 17.12.2026<br>
+> **Opprettet dato:** 18.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [tidevann@kartverket.no](mailto:tidevann@kartverket.no)
 
