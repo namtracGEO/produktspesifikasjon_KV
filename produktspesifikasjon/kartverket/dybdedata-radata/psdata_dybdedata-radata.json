@@ -119,9 +119,9 @@
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Datamodell fra UML dybdedata-1.0",
+        "scopeIdentification": "Datamodell (utkast)",
         "level": "dataset",
-        "levelDescription": "SOSI-modellen Dybdedata 1.0 fra modellregisteret. Fagpersonen må sjekke at den passer rådataene."
+        "levelDescription": "Forslag til datamodell for rådata (x,y,z). Sjømålingen bruker de samme"
       }
     }
   ],
@@ -212,7 +212,7 @@
     "om_produktet": 204,
     "formaal": 39,
     "bruksomraade": 39,
-    "omfang": 39,
+    "omfang": 35,
     "datainnhold_og_struktur": 0,
     "referansesystem": 6,
     "datakvalitet": 24,
@@ -222,7 +222,7 @@
     "leveranse": 10,
     "metadata": 12,
     "tilleggsinformasjon": 4,
-    "datamodell": 4447
+    "datamodell": 579
   },
   "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }
