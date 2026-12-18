@@ -167,7 +167,7 @@ Egenskaper
     </tr>
     <tr>
       <td>datakvalitet</td>
-      <td>Samlet kvalitetsklasse for målingen (1–4).</td>
+      <td>Datakvalitetskategori for sjømålingen, fra 1 (best) til 4 (dårligst).</td>
       <td><a href="#kodeliste-datakvalitetsklasse">Datakvalitetsklasse</a><br />(kodeliste)</td>
       <td>0..1</td>
     </tr>
@@ -431,7 +431,7 @@ Koder
 
 #### <a id="kodeliste-datakvalitetsklasse"></a>«CodeList» Datakvalitetsklasse
 
-**Definisjon:** Samlet kvalitetsklasse for målingen (feltet data_quality). Tjenesten har verdiene 1–4. Hva klassene betyr, må fylles inn av fagperson.
+**Definisjon:** Datakvalitetskategorier fra 1 (best) til 4 (dårligst). Kilde: Kartverket, hjelpesiden for Dekningsgrad (styrhuset), 18.12.2026.
 
 Koder
 
