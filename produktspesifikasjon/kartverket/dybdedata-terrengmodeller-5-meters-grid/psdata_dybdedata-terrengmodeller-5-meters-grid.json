@@ -1,0 +1,364 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Dybdedata - terrengmodeller 5 meters grid",
+  "format": "text/html",
+  "date": {
+    "creation": "2018-04-05",
+    "revision": "2026-12-11"
+  },
+  "language": "nor",
+  "contact": {
+    "organizationName": "Kartverket",
+    "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
+    "electronicMailAddress": "kundesenter@kartverket.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Dybdedata - terrengmodeller 5 meters grid",
+    "abstract": "Datasettet viser terrengvariasjoner på havbunnen. Terrengmodellene har blitt produsert av innsamlede sjømålingsdata av høy kvalitet. Dekningsområdet er avhengig av kartleggingen i forbindelse med MAREANO programmet. MAREANO har kartlagt havområdene utenfor Møre og Romsdal, Trøndelag, Nordland, Troms, Finnmark, Barentshavet øst og ellers utvalgte områder ved Svalbard. Dekningsområdet utvides kontinuerlig etterhvert som nye områder blir kartlagt. Oppløsningen på terrengmodellene er 5m x 5m. Terrengmodellene tilbys i UTM sone 33 og geografisk WGS84. Det innebærer at enkelte kartdata ikke ligger i den UTM-sonen som dekker det aktuelle området.",
+    "purpose": {
+      "summary": "Kan være egnet for planlegging på detaljnivå. Ofte brukte formål er planlegging av trasé for sjøkabel, rørledning, undersjøisk tunnel etc. Utbygging i havneområder eller kystsonen. Ulike typer temakart. Petroleumsaktivitet. Modellering av havstrømmer, havstigning, marin forurensing etc. Fiskeri og havbruk. Kartlegging av bunnforhold, marin vegetasjon, verneområder etc. Beredskap, søk og redning.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Kan være egnet for planlegging på detaljnivå. Ofte brukte formål er planlegging av trasé for sjøkabel, rørledning, undersjøisk tunnel etc. Utbygging i havneområder eller kystsonen. Ulike typer temakart. Petroleumsaktivitet. Modellering av havstrømmer, havstigning, marin forurensing etc. Fiskeri og havbruk. Kartlegging av bunnforhold, marin vegetasjon, verneområder etc. Beredskap, søk og redning."
+      }
+    },
+    "topicCategory": [
+      "Kyst og sjø"
+    ],
+    "spatialRepresentationType": "Rasterbilde/digital terrengmodell",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 5
+      }
+    },
+    "supplementalInformation": "Datasettet er organisert som celler med utstrekning på 0,5 grader x 0,5 grader. Cellene er tilgjengelige i 4 ulike format: 1)ASCII XYZ UTM33. 2)ASCII NED GEOGRAFISKE. 3)ASCII ENH GEOGRAFISKE. NED/ENH betyr at fila er organisert i 3 kolonner som North East Depth / East North Height . NED/ENH kan eksempelvis importeres i kartplottere fra henholdsvis OLEX/ FURUNO 4)GEOTIFF UTM33. Innenfor territorialgrensa er terrengmodeller tilgjengelig i 50m x 50m oppløsning. For havområdene utenfor territorialgrensa er i tillegg terrengmodeller tilgjengelig i 5m x 5m / 25m x 25m oppløsning. Datasett for et større kystnært område på Søre Sunnmøre har tidligere blitt avgradert og er derfor også tilgjengelig som terrengmodeller i 5m x 5m oppløsning.",
+    "uniqueId": "https://data.geonorge.no/sosi/hoydedata/dybdegrid_5",
+    "keyword": [
+      "Hav",
+      "DTM",
+      "3D",
+      "Flerstråle",
+      "Multistråle",
+      "Terrengmodell",
+      "Digital terrengmodell",
+      "Sjø",
+      "Kyst",
+      "Grid",
+      "Dybde",
+      "Havdyp",
+      "Sjødyp",
+      "Havbunn",
+      "Sjøbunn",
+      "Dybdedata",
+      "Batymetri",
+      "Barentshavet",
+      "Norskehavet",
+      "Mareano",
+      "Marine grunnkart",
+      "Høyde",
+      "beredskapsbase",
+      "Det offentlige kartgrunnlaget",
+      "geodataloven",
+      "Norge digitalt",
+      "modellbaserteVegprosjekter",
+      "fellesDatakatalog",
+      "Basis geodata",
+      "Sjødivisjonen",
+      "KVSD"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Ingen begrensninger på bruk er oppgitt."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY 4.0 (CC BY 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/deed.no",
+        "otherConstraints": "Dybdedata med høyere oppløsning enn 50m x 50m tilknyttet Norges territorialfarvann er gradert informasjon. Det finnes derfor ikke Sjø terrengmodeller DTM5 tilgjengelig kystnært."
+      },
+      "securityConstraints": {
+        "classification": "Ugradert"
+      }
+    },
+    "contact": [
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "owner"
+      },
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "pointOfContact"
+      },
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Ukentlig",
+    "extent": {
+      "geographicDescription": [
+        "Norge",
+        "Nord-Norge",
+        "kystnær",
+        "hav",
+        "sjødata",
+        "Barentshavet",
+        "Norskehavet"
+      ]
+    },
+    "date": {
+      "creation": "2018-04-05",
+      "publication": "2018-04-05",
+      "revision": "2026-12-11"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      },
+      {
+        "code": "EPSG:4326",
+        "name": "WGS84 Geografisk"
+      },
+      {
+        "code": "EPSG:25833",
+        "name": "EUREF89 UTM sone 33, 2d"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "SOSI produktspesifikasjon: Sjø terrengmodeller",
+        "descriptiveResult": "Dataene er i henhold til produktspesifikasjonen"
+      },
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "98"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Ukentlig",
+    "maintenanceAndUpdateStatement": "Må oppdateres"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "Dybdedata modelleres og sammenstilles til terrengmodeller, i celler på størrelse 0.5 x 0.5 grader (D-celler). Modeller med 1 eller 2 meters oppløsning sammenstilles i celler på 0.25 x 0.25 grader (EFGH-celler). Kystkonturen er ikke integrert i modelleringsprosessen, derfor, kan noe overlapp med land forekomme. Ved overlappende data prioriteres det etter oppløsning og måletidspunkt. Terrengmodellene kontrolleres blant annet for trinneffekt i overlappsonen mellom datasettene og regelmessigheter som støy og spikes. Det modelleres i ulike oppløsninger. 1m, 2m, 5m, 10m, 25m og 50m som standard oppløsning som blir gjort tilgjengelig til Mareano-partnere, mens 5m, 25 m og 50 m tilgjengeliggjøres også gjennom Geonorge."
+    }
+  },
+  "portrayal": {
+    "name": "Tegneregler",
+    "linkage": "https://register.geonorge.no/register/versjoner/tegneregler/kartverket/dybdedata-terrengmodeller"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "cellevis,",
+          "deliveryMediumName": "Geonorge nedlastning",
+          "deliveryService": {
+            "serviceEndpoint": "https://nedlasting.geonorge.no/api/capabilities/13b707ad-a379-4bf0-a707-da237d646f44",
+            "serviceProperty": {
+              "type": "Geonorge nedlastning",
+              "value": "GEONORGE:DOWNLOAD"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "ENH"
+          },
+          {
+            "formatName": "NED"
+          },
+          {
+            "formatName": "TIFF"
+          },
+          {
+            "formatName": "XYZ"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "cellevis,",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/SjoTerrengmodellerDTM5_AtomFeedENH.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "ENH"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "cellevis,",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/SjoTerrengmodellerDTM5_AtomFeedNED.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "NED"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "cellevis,",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/SjoTerrengmodellerDTM5_AtomFeedTIFF.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "TIFF"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "cellevis,",
+          "deliveryMediumName": "Atom Feed",
+          "deliveryService": {
+            "serviceEndpoint": "http://nedlasting.geonorge.no/geonorge/ATOM-feeds/SjoTerrengmodellerDTM5_AtomFeedXYZ.xml",
+            "serviceProperty": {
+              "type": "Atom Feed",
+              "value": "W3C:AtomFeed"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XYZ"
+          }
+        ]
+      }
+    },
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Dybdedata skyggerelieff grå WMS",
+          "deliveryService": {
+            "serviceEndpoint": "https://wms.geonorge.no/skwms1/wms.havbunnraster3?service=WMS&request=GetCapabilities",
+            "serviceProperty": {
+              "type": "Dybdedata skyggerelieff grå WMS",
+              "value": "WMS-tjeneste"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "wms"
+          }
+        ],
+        "deliveryScope": "Tjeneste"
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-12-17",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Kartverket",
+      "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
+      "electronicMailAddress": "kundesenter@kartverket.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "13b707ad-a379-4bf0-a707-da237d646f44",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/13b707ad-a379-4bf0-a707-da237d646f44"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://www.kartverket.no/data/kartdataer/Dybdedata/Terrengmodeller-havbunn/"
+    },
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/kartverket/sjo-terrengmodeller"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.kartverket.no/api-og-data/terrengdata"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 5,
+    "om_produktet": 185,
+    "formaal": 50,
+    "bruksomraade": 50,
+    "omfang": 43,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 15,
+    "datakvalitet": 34,
+    "datafangst_og_produksjon": 101,
+    "vedlikehold": 3,
+    "presentasjon": 2,
+    "leveranse": 55,
+    "metadata": 12,
+    "tilleggsinformasjon": 118,
+    "datamodell": 85
+  },
+  "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
+}

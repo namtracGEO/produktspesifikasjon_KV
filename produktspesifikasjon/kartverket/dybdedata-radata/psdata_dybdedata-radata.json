@@ -1,0 +1,228 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Dybdedata - rådata",
+  "format": "text/html",
+  "date": {
+    "creation": "2015-01-12",
+    "revision": "2017-10-05"
+  },
+  "language": "nor",
+  "contact": {
+    "individualName": "Matilde Skjæveland Skår",
+    "organizationName": "Kartverket",
+    "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
+    "electronicMailAddress": "kundesenter@kartverket.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Dybdedata - rådata",
+    "abstract": "Dette er de mest detaljerte dybdedataene Kartverket har. Dataene blir innsamlet ved kartlegging av havbunnen i Norges kyst og havområder. For store deler av kysten har vi detaljerte dybdedata innsamlet ved bruk av multistråle ekkolodd. For andre områder finnes kun eldre målinger med grovere oppløsning.  Dataene er tilgjengelig som målte punkter/grid. For nyere målinger finnes også loggdata(.all) med backscatter informasjon og vannkolonnedata(.wcd).\n\nDybdedata tilknyttet Norges territorialfarvann med høyere oppløsning enn 50m x 50m er generelt gradert konfidensielt. Det er mulig å søke tilgang til høyoppløselige dybdedata, dersom du har et samfunnsnyttig formål som du trenger tilgang til dybdedata for. Typisk slike formål kan være planlegging av trase for sjøkabel eller utbygging i kystsonen. Søknadsskjema for tilgang til høyoppløselige dybdedata finnes på dybdedata.kartverket.no.",
+    "purpose": {
+      "summary": "Trasé for sjøkabel, rørledning, undersjøisk tunnel etc. Utbygging i havneområder eller kystsonen. Ulike typer temakart. Petroleumsaktivitet. Modellering av havstrømmer, havstigning, marin forurensing etc. Fiskeri og havbruk. Kartlegging av bunnforhold, marin vegetasjon, verneområder etc. Beredskap, søk og redning. Arkeologiske undersøkelser.",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Trasé for sjøkabel, rørledning, undersjøisk tunnel etc. Utbygging i havneområder eller kystsonen. Ulike typer temakart. Petroleumsaktivitet. Modellering av havstrømmer, havstigning, marin forurensing etc. Fiskeri og havbruk. Kartlegging av bunnforhold, marin vegetasjon, verneområder etc. Beredskap, søk og redning. Arkeologiske undersøkelser."
+      }
+    },
+    "topicCategory": [
+      "Kyst og sjø"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "spatialResolution": {
+      "distance": {
+        "uom": "meter",
+        "value": 1
+      }
+    },
+    "uniqueId": "https://data.geonorge.no/sosi/dybdedata/dybdedata_raadata",
+    "keyword": [
+      "sjø",
+      "dybdepunkt",
+      "kyst",
+      "MAREANO",
+      "dybdedata",
+      "batymetri",
+      "DTM",
+      "sjømåling",
+      "Marine grunnkart",
+      "Høyde",
+      "Norge digitalt",
+      "modellbaserteVegprosjekter",
+      "fellesDatakatalog",
+      "Høydedata"
+    ],
+    "restriction": {
+      "resourceConstraints": {
+        "useLimitations": "Ikke for navigasjon. Rådata innenfor 12nm er gradert informasjon, mens rådata utenfor 12nm er lisensiert etter CCBY 4.0."
+      },
+      "legalConstraints": {
+        "accessConstraints": "Beskyttet",
+        "useConstraints": "Lisens",
+        "license": "Creative Commons BY 4.0 (CC BY 4.0)",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "otherConstraints": "Tilgang søkes om via dybdedata.kartverket.no.",
+        "reference": "https://lovdata.no/dokument/NL/lov/2017-06-21-88"
+      },
+      "securityConstraints": {
+        "classification": "Konfidensielt"
+      }
+    },
+    "contact": [
+      {
+        "individualName": "Matilde Skjæveland Skår",
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "owner"
+      },
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "pointOfContact"
+      },
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "kundesenter@kartverket.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Kontinuerlig",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "4.0",
+        "eastBoundLongitude": "32.0",
+        "southBoundLatitude": "57.0",
+        "northBoundLatitude": "72.0"
+      },
+      "geographicDescription": [
+        "Norges kystnære sjøområder",
+        "Svalbards kystnære sjøområder",
+        "Barentshavet",
+        "Norskehavet",
+        "Nordsjøen",
+        "Skagerrak"
+      ]
+    },
+    "date": {
+      "creation": "2015-01-12",
+      "publication": "2015-01-12",
+      "revision": "2017-10-05"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell fra UML dybdedata-1.0",
+        "level": "dataset",
+        "levelDescription": "SOSI-modellen Dybdedata 1.0 fra modellregisteret. Fagpersonen må sjekke at den passer rådataene."
+      }
+    }
+  ],
+  "referenceSystemSection": {
+    "spatialReferenceSystem": [
+      {
+        "code": "EPSG:4326",
+        "name": "WGS84 Geografisk"
+      },
+      {
+        "code": "EPSG:4326",
+        "name": "WGS84 Geografisk"
+      }
+    ]
+  },
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    },
+    "report": [
+      {
+        "nameOfMeasure": "Prosentvis oppfyllelse av FAIR-prinsipper",
+        "measureDescription": "Angir fullstendighet i forhold til krav fra FAIR-prinsippene (The FAIR Guiding Principles for scientific data management and stewardship)",
+        "result": "60"
+      }
+    ]
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Kontinuerlig",
+    "maintenanceAndUpdateStatement": "Kontinuerlig oppdatert"
+  },
+  "dataCaptureAndProductionSection": {
+    "DataAcquisitionAndProcessing": {
+      "dataCaptureStatement": "For moderne data innsamlet ved bruk av multistråle ekkolodd, vil oppløsningen variere mellom 1m x 1m grid kystnært for nyere målinger eller som punktdata med enda høyere oppløsning. Moderne målinger som er av noe eldre dato eller på dypere vann vil ofte ha en noe lavere oppløsning, typisk fra 3m x 3m til 10m x 10m. For eldre data innsamlet ved bruk av utstyr som enkeltstråle ekkolodd, håndlodd eller maskinlodd, vil oppløsning typisk være 20-50m mellom hvert registrerte dybdepunkt i grunne kystnære områder. Midtfjords vil oppløsningen være lavere."
+    }
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "deliveryMediumName": "Ingen online tilgang",
+          "deliveryService": {
+            "serviceEndpoint": "http://survey.kartverket.no/",
+            "serviceProperty": {
+              "type": "Ingen online tilgang",
+              "value": "GEONORGE:OFFLINE"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "ASCII x,y,z"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-11-24",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Kartverket",
+      "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
+      "electronicMailAddress": "kundesenter@kartverket.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "2fe7b56c-334d-4660-ac50-6fcf973a0f70",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/2fe7b56c-334d-4660-ac50-6fcf973a0f70"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Produktark",
+      "href": "https://register.geonorge.no/register/versjoner/produktark/kartverket/dybdedata-radata"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://www.kartverket.no/api-og-data/bestille-dybdedata"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 8,
+    "om_produktet": 204,
+    "formaal": 39,
+    "bruksomraade": 39,
+    "omfang": 39,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 6,
+    "datakvalitet": 24,
+    "datafangst_og_produksjon": 88,
+    "vedlikehold": 3,
+    "presentasjon": 0,
+    "leveranse": 10,
+    "metadata": 12,
+    "tilleggsinformasjon": 4,
+    "datamodell": 4447
+  },
+  "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
+}

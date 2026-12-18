@@ -1,0 +1,9 @@
+metadataId: 67a3a191-49cc-45bc-baf0-eaaf7c513549
+output_directory: produktspesifikasjon/kartverket
+product_slug: dybdedata-terrengmodeller-50-meters-grid
+updated: '2026-12-17'
+scopes:
+- name: Datamodell (utkast)
+  url: inputs/dybdedata-terrengmodeller-50-meters-grid/datamodell-utkast.feature_types.json
+  generator: custom
+  description: 'Utkast laget av Claude ut fra metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister.'

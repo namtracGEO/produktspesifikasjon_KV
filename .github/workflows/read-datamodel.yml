@@ -1,0 +1,125 @@
+name: Les inn datamodell
+# Navnet på kjøringen bærer config og datakilde, så web-editoren finner sin kjøring.
+run-name: Les inn datamodell ${{ inputs.config_path }} / ${{ inputs.scope }}
+
+# Leser bare datamodellen til én datakilde fra kilden (XMI, OGC API, GeoPackage,
+# PostGIS) og committer featurekatalogen (<scope>_feature_catalogue.json) rett til
+# branchen — ingen Geonorge-metadata, dokument, diagrammer eller andre leveranser, og
+# ingen PR. Web-editoren kjører den når en datamodell skal redigeres eller overtas før
+# dokumentasjonen er generert. Neste Generate skriver den samme fila på nytt.
+
+permissions:
+  contents: write
+
+on:
+  workflow_dispatch:
+    inputs:
+      config_path:
+        description: Config-fila (YAML) i repo-roten.
+        required: true
+      scope:
+        description: Datakilden (scope-slug, f.eks. «innsyn»).
+        required: true
+
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+
+      - name: Install PyYAML
+        run: pip install PyYAML
+
+      - name: Load config
+        id: config
+        env:
+          CONFIG_PATH: ${{ inputs.config_path }}
+          SCOPE: ${{ inputs.scope }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import re
+          import unicodedata
+
+          import yaml
+
+          workspace = os.getcwd()
+          target = os.path.normpath(os.path.join(workspace, os.environ["CONFIG_PATH"]))
+          if os.path.commonpath([workspace, target]) != workspace:
+              raise SystemExit("Config path must stay inside the repository")
+          with open(target, encoding="utf-8") as fh:
+              config = yaml.safe_load(fh) or {}
+
+          def slug(text):
+              norm = unicodedata.normalize("NFKD", str(text or ""))
+              ascii_text = norm.encode("ascii", "ignore").decode("ascii")
+              return re.sub(r"[^a-z0-9]+", "-", ascii_text.lower()).strip("-")
+
+          scopes = [dict(s) for s in config.get("scopes") or [] if isinstance(s, dict)]
+          wanted = os.environ["SCOPE"]
+          slugs = [slug(s.get("name")) or f"scope_{i}" for i, s in enumerate(scopes, start=1)]
+          if wanted not in slugs:
+              raise SystemExit(f"Datakilden «{wanted}» finnes ikke i {os.environ['CONFIG_PATH']}")
+          scope = scopes[slugs.index(wanted)]
+
+          # Pålogging: bare secret-NAVNENE leses her; verdiene slås opp med
+          # secrets[...] i steget under.
+          username_secret = scope.get("username_secret") or ""
+          password_secret = scope.get("password_secret") or ""
+          for s in scopes:
+              s.pop("username_secret", None)
+              s.pop("password_secret", None)
+
+          features = config.get("include_only_features") or []
+          if isinstance(features, str):
+              features = [f.strip() for f in features.split(",")]
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+              out.write(f"output-directory={config.get('output_directory') or 'produktspesifikasjon'}\n")
+              out.write(f"product-slug={config.get('product_slug') or ''}\n")
+              out.write(f"feature-type-filter={','.join(f for f in features if f)}\n")
+              out.write(f"username_secret={username_secret}\n")
+              out.write(f"password_secret={password_secret}\n")
+              out.write("scopes=" + json.dumps(scopes, ensure_ascii=False, default=str) + "\n")
+          PY
+
+      - id: read
+        uses: arkitektum/ps.editor.actions/read-datamodel@main
+        with:
+          scopes: ${{ steps.config.outputs.scopes }}
+          scope: ${{ inputs.scope }}
+          product-slug: ${{ steps.config.outputs.product-slug }}
+          output-directory: ${{ steps.config.outputs.output-directory }}
+          feature-type-filter: ${{ steps.config.outputs.feature-type-filter }}
+          # Samme oppslag som Generate: secret-navnet fra config, ellers CLIENTID/CLIENTKEY.
+          ogc-username: ${{ secrets[steps.config.outputs.username_secret] || secrets.CLIENTID }}
+          ogc-password: ${{ secrets[steps.config.outputs.password_secret] || secrets.CLIENTKEY }}
+
+      - name: Commit data model
+        env:
+          CATALOGUE: ${{ steps.read.outputs.feature-catalogue-json }}
+          SCOPE: ${{ inputs.scope }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$CATALOGUE"
+          if git diff --cached --quiet; then
+            echo "Datamodellen er uendret."
+            exit 0
+          fi
+          git commit -m "Les inn datamodell for $SCOPE"
+          # Andre kjøringer kan ha pushet i mellomtiden (f.eks. en annen datakilde).
+          for attempt in 1 2 3 4 5; do
+            if git push; then
+              exit 0
+            fi
+            sleep $((attempt * 2))
+            git pull --rebase
+          done
+          exit 1

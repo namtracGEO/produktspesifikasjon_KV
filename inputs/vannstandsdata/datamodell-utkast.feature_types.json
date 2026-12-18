@@ -1,0 +1,207 @@
+[
+  {
+    "name": "Fellesegenskaper",
+    "description": "abstrakt objekttype som bærer sentrale egenskaper som er anbefalt for bruk i produktspesifikasjoner. Merknad: Disse egenskapene skal derfor ikke modelleres inn i fagområdemodeller.",
+    "abstract": true,
+    "attributes": [
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "cardinality": "1",
+        "description": "unik identifikasjon av et objekt Merknad FKB: Unik identifikasjon av et objekt, ivaretas av den ansvarlige produsent/forvalter, og som kan benyttes av eksterne applikasjoner som referanse til objektet. Den unike identifikatoren er unik for kartobjektet og skal ikke endres i kartobjektets levetid. Dette må ikke forveksles med en tematisk identifikator (for eksempel bygningsnummer) som unikt identifiserer et objekt i virkeligheten. En bygning med samme bygningsnummer vil kunne representeres i mange kartprodukter der det finnes en unik identifikasjon i hver av dem. For FKB benyttes UUID (Universally unique identifier) som lokalId. Dette innebærer at lokalId alene alltid vil være unik. Likevel skal alltid navnerom også angis. Navnerom angir FKB-datasettet.",
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "lokal identifikator av et objekt Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet. For FKB-data benyttes UUID som lokalId."
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI Eksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0 Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no"
+          },
+          {
+            "name": "versjonId",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
+          }
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
+        "standardType": "Identifikasjon"
+      },
+      {
+        "name": "datafangstdato",
+        "type": "Date",
+        "cardinality": "1",
+        "description": "dato når objektet siste gang ble registrert/observert/målt i terrenget Merknad: I mange tilfeller er denne forskjellig fra Oppdateringsdato, da registrerte endringer kan bufres i en kortere eller lengre periode før disse legges inn i databasen. Ved førstegangsregistrering settes Datafangstdato lik førsteDatafangstdato."
+      },
+      {
+        "name": "gyldigFra",
+        "type": "DateTime",
+        "cardinality": "0..1",
+        "description": "dato for når objektet er gyldig fra"
+      },
+      {
+        "name": "gyldigTil",
+        "type": "DateTime",
+        "cardinality": "0..1",
+        "description": "dato for når objektet ikke lenger er gyldig"
+      }
+    ],
+    "standardType": "Fellesegenskaper"
+  },
+  {
+    "name": "Vannstandsstasjon",
+    "description": "Fast målestasjon for vannstand langs kysten.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "GM_Point",
+        "description": "Stasjonens posisjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "stasjonskode",
+        "type": "CharacterString",
+        "description": "Kortkode for stasjonen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "stasjonsnavn",
+        "type": "CharacterString",
+        "description": "Navn på stasjonen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "idriftsatt",
+        "type": "Date",
+        "description": "Dato stasjonen ble satt i drift.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ],
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ]
+    }
+  },
+  {
+    "name": "Vannstandsverdi",
+    "description": "Én verdi i en tidsserie for et sted (målt, beregnet, varslet eller predikert).\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "GM_Point",
+        "description": "Stedet verdien gjelder (stasjon eller modellert sted).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tidspunkt",
+        "type": "DateTime",
+        "description": "Tidspunkt i UTC.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "vannstand",
+        "type": "Real",
+        "description": "Vannstand i centimeter over referansenivået.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "datatype",
+        "type": "CharacterString",
+        "description": "Hva slags verdi det er.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "observasjon",
+              "label": "observasjon"
+            },
+            {
+              "value": "tidevannsprediksjon",
+              "label": "tidevannsprediksjon"
+            },
+            {
+              "value": "vannstandsvarsel",
+              "label": "vannstandsvarsel"
+            },
+            {
+              "value": "værvirkning",
+              "label": "værvirkning"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "referansenivå",
+        "type": "CharacterString",
+        "description": "Høydereferansen verdien er oppgitt mot.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "sjøkartnull (LAT)",
+              "label": "sjøkartnull (LAT)"
+            },
+            {
+              "value": "NN2000",
+              "label": "NN2000"
+            },
+            {
+              "value": "middelvann",
+              "label": "middelvann"
+            },
+            {
+              "value": "laveste astronomiske tidevann",
+              "label": "laveste astronomiske tidevann"
+            },
+            {
+              "value": "høyeste astronomiske tidevann",
+              "label": "høyeste astronomiske tidevann"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ],
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ]
+    }
+  }
+]

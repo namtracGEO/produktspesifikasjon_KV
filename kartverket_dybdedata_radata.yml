@@ -1,0 +1,9 @@
+metadataId: 2fe7b56c-334d-4660-ac50-6fcf973a0f70
+output_directory: produktspesifikasjon/kartverket
+product_slug: dybdedata-radata
+updated: '2026-12-16'
+scopes:
+- name: Datamodell fra UML dybdedata-1.0
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Statens%20kartverk/Dybdedata-1.0.xml
+  generator: xmi
+  description: 'SOSI-modellen Dybdedata 1.0 fra modellregisteret. Fagpersonen må sjekke at den passer rådataene.'

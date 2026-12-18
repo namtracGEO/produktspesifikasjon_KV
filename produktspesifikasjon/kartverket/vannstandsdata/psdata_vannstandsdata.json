@@ -1,0 +1,180 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Vannstandsdata og vannstandsinformasjon",
+  "format": "text/html",
+  "date": {
+    "creation": "2022-08-04",
+    "revision": "2022-08-04"
+  },
+  "language": "nor",
+  "contact": {
+    "organizationName": "Kartverket",
+    "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
+    "electronicMailAddress": "tidevann@kartverket.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Vannstandsdata og vannstandsinformasjon",
+    "abstract": "Vannstandsdata består av måleserier og bearbeidede tidsserier, samt data og informasjon basert på analyser av disse. Datasettet inkluderer en modell som gir estimerte data tilpasset til nesten alle steder lang kysten. Modeller for landheving og fremskrivinger av havnivå inngår også i datasettet.\n\nTilgjengelige tidsserier for et sted er vannstand, vannstandsvarsel (i samarbeid med Meteorologisk institutt), tidevannsprediksjoner og -tabeller, måndlige og årlige minimum, maksimum og gjennomsnittsverdier, og ulike fremskrivinger av fremtidig havnivåendring basert på ulike utslippsscenarioer fra IPCC.\n\nDatasettet inneholder vertikale referansenivåer som middelvann, sjøkartnull og NN2000, ulike tidevannsnivåer, returnivåer for ekstrem vannstand (stormflo), og anbefalte nivåer for planlegging og bygging i kystsonen. Videre finnes også tall for landheving og harmoniske konstituenter for beregning av tidevann.\n\nVed posisjonssøk i API-et for vannstand får man modellerte data best tilpasset dette stedet, se opplag for Vannstand API for mer om dette. Bare ved søk på en stasjon (eller en posisjon med en permanent vannstandsmåler) får man data som er observert på dette stedet. API-et gir per nå bare bearbeidede tidsserier for de permanente vannstandsmålerne. Rådata og tidsserier fra de mange hundre andre målestedene kan fåes på forespørsel.",
+    "purpose": {
+      "summary": "Planlegging, beredskap, forskning",
+      "useCase": {
+        "name": "Bruksområde",
+        "summary": "Tidsserier til analyser, forskning"
+      }
+    },
+    "topicCategory": [
+      "Kyst og sjø"
+    ],
+    "spatialRepresentationType": "Vektor",
+    "uniqueId": "999386cb-926e-45b5-9a1b-f71022747486",
+    "keyword": [
+      "vannstand",
+      "tidevann",
+      "havnivå",
+      "flo og fjære",
+      "tidevannstabell",
+      "landheving",
+      "vannstandsvarsel",
+      "referansenivå",
+      "ekstremverdi",
+      "stormflo"
+    ],
+    "restriction": {
+      "legalConstraints": {
+        "accessConstraints": "Åpne data",
+        "useConstraints": "Lisens",
+        "license": "No conditions apply to access and use",
+        "licenseUrl": "http://inspire.ec.europa.eu/metadata-codelist/ConditionsApplyingToAccessAndUse/noConditionsApply"
+      }
+    },
+    "contact": [
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "tidevann@kartverket.no",
+        "role": "owner"
+      },
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "tidevann@kartverket.no",
+        "role": "pointOfContact"
+      },
+      {
+        "organizationName": "Kartverket",
+        "electronicMailAddress": "tidevann@kartverket.no",
+        "role": "publisher"
+      }
+    ],
+    "maintenance": "Kontinuerlig",
+    "extent": {
+      "geographicElement": {
+        "westBoundLongitude": "2.0",
+        "eastBoundLongitude": "33.0",
+        "southBoundLatitude": "57.0",
+        "northBoundLatitude": "72.0"
+      },
+      "geographicDescription": [
+        "Norskekysten",
+        "Svalbard"
+      ]
+    },
+    "date": {
+      "creation": "2022-08-04",
+      "publication": "2022-08-04",
+      "revision": "2022-08-04"
+    },
+    "language": "nor"
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Datamodell (utkast)",
+        "level": "dataset",
+        "levelDescription": "Utkast laget av Claude ut fra tjenesten og metadata (desember 2026). Fagpersonen i etaten må sjekke navn, typer og kodelister."
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    }
+  },
+  "maintenanceSection": {
+    "maintenanceAndUpdateFrequency": "Kontinuerlig"
+  },
+  "deliverySection": [
+    {
+      "delivery": {
+        "deliveryMedium": {
+          "unitsOfDelivery": "landsfiler",
+          "deliveryMediumName": "Webside",
+          "deliveryService": {
+            "serviceEndpoint": "https://kartverket.no/til-sjos/se-havniva",
+            "serviceProperty": {
+              "type": "Webside",
+              "value": "WWW:LINK-1.0-http--link"
+            }
+          }
+        },
+        "deliveryFormat": [
+          {
+            "formatName": "XML"
+          }
+        ]
+      }
+    }
+  ],
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-09-23",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Kartverket",
+      "logo": "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png",
+      "electronicMailAddress": "tidevann@kartverket.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "999386cb-926e-45b5-9a1b-f71022747486",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/999386cb-926e-45b5-9a1b-f71022747486"
+    }
+  },
+  "additionalReferences": [
+    {
+      "title": "Hjelp",
+      "href": "https://kartverket.no/til-sjos/se-havniva/lar-om-tidevann-og-vannstand"
+    },
+    {
+      "title": "Produktside",
+      "href": "https://kartverket.no/api-og-data/tidevann-og-vannstandsdata"
+    }
+  ],
+  "chapterAutofill": {
+    "om_spesifikasjonen": 5,
+    "om_produktet": 226,
+    "formaal": 3,
+    "bruksomraade": 4,
+    "omfang": 45,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 1,
+    "datafangst_og_produksjon": 0,
+    "vedlikehold": 1,
+    "presentasjon": 0,
+    "leveranse": 6,
+    "metadata": 12,
+    "tilleggsinformasjon": 4,
+    "datamodell": 162
+  },
+  "specificationContact": "Kartverket, [tidevann@kartverket.no](mailto:tidevann@kartverket.no)"
+}

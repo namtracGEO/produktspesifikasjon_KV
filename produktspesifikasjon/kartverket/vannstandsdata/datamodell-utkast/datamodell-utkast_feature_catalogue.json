@@ -1,0 +1,143 @@
+[
+  {
+    "name": "Vannstandsstasjon",
+    "description": "Fast målestasjon for vannstand langs kysten.\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Stasjonens posisjon.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "stasjonskode",
+        "type": "CharacterString",
+        "description": "Kortkode for stasjonen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "stasjonsnavn",
+        "type": "CharacterString",
+        "description": "Navn på stasjonen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "idriftsatt",
+        "type": "Date",
+        "description": "Dato stasjonen ble satt i drift.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  },
+  {
+    "name": "Vannstandsverdi",
+    "description": "Én verdi i en tidsserie for et sted (målt, beregnet, varslet eller predikert).\n\nUTKAST: forslag laget fra tjenesten og metadata. Må kontrolleres av fagperson.",
+    "attributes": [
+      {
+        "name": "posisjon",
+        "type": "Punkt",
+        "description": "Stedet verdien gjelder (stasjon eller modellert sted).",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "tidspunkt",
+        "type": "DateTime",
+        "description": "Tidspunkt i UTC.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "vannstand",
+        "type": "Real",
+        "description": "Vannstand i centimeter over referansenivået.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "datatype",
+        "type": "CharacterString",
+        "description": "Hva slags verdi det er.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "observasjon",
+              "label": "observasjon"
+            },
+            {
+              "value": "tidevannsprediksjon",
+              "label": "tidevannsprediksjon"
+            },
+            {
+              "value": "vannstandsvarsel",
+              "label": "vannstandsvarsel"
+            },
+            {
+              "value": "værvirkning",
+              "label": "værvirkning"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      },
+      {
+        "name": "referansenivå",
+        "type": "CharacterString",
+        "description": "Høydereferansen verdien er oppgitt mot.",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "listedValues": [
+            {
+              "value": "sjøkartnull (LAT)",
+              "label": "sjøkartnull (LAT)"
+            },
+            {
+              "value": "NN2000",
+              "label": "NN2000"
+            },
+            {
+              "value": "middelvann",
+              "label": "middelvann"
+            },
+            {
+              "value": "laveste astronomiske tidevann",
+              "label": "laveste astronomiske tidevann"
+            },
+            {
+              "value": "høyeste astronomiske tidevann",
+              "label": "høyeste astronomiske tidevann"
+            }
+          ],
+          "definition": "Kodeliste (utkast) – fagperson må bekrefte verdiene."
+        },
+        "taggedValues": {
+          "kilde": "forslag"
+        }
+      }
+    ]
+  }
+]
