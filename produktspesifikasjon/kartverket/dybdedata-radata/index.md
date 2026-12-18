@@ -1,6 +1,6 @@
 ---
 title: "Dybdedata - rådata"
-updated: "2026-12-17"
+updated: "2026-12-18"
 organization: "Kartverket"
 logo: "https://register.geonorge.no/data/organizations/971040238_Kartverket_liten.png"
 ---
@@ -29,8 +29,8 @@ Norges kystnære sjøområder, Svalbards kystnære sjøområder, Barentshavet, N
 
 
 > **Denne versjonen av produktspesifikasjonen:** <br>
-> **Opprettet dato:** 16.12.2026<br>
-> **Endret dato:** 17.12.2026<br>
+> **Opprettet dato:** 18.12.2026<br>
+> **Endret dato:** 18.12.2026<br>
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)
 
@@ -83,25 +83,25 @@ Trasé for sjøkabel, rørledning, undersjøisk tunnel etc. Utbygging i havneomr
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
-### Datamodell fra UML dybdedata-1.0
+### Datamodell (utkast)
 
 **Nivå**: dataset
 
-**Nivåbeskrivelse**: SOSI-modellen Dybdedata 1.0 fra modellregisteret. Fagpersonen må sjekke at den passer rådataene.
+**Nivåbeskrivelse**: Forslag til datamodell for rådata (x,y,z). Sjømålingen bruker de samme
 
 ## Datainnhold og struktur
 
 
 
-### Datamodell - Datamodell fra UML dybdedata-1.0
+### Datamodell - Datamodell (utkast)
 
 
 
-<a href="datamodell-fra-uml-dybdedata-1-0/datamodell-fra-uml-dybdedata-1-0_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell-fra-uml-dybdedata-1-0/datamodell-fra-uml-dybdedata-1-0_feature_catalogue.png" alt="Datamodell Datamodell fra UML dybdedata-1.0" style="max-width: 100%; height: auto;" /></a>
+<a href="datamodell-utkast/datamodell-utkast_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell-utkast/datamodell-utkast_feature_catalogue.png" alt="Datamodell Datamodell (utkast)" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "Datamodell fra UML dybdedata-1.0" (diagram per pakke og objektkatalog)](datamodell-fra-uml-dybdedata-1-0/objektkatalog.html)
+➡️ [Se full datamodell for omfang "Datamodell (utkast)" (diagram per pakke og objektkatalog)](datamodell-utkast/objektkatalog.html)
 
 ## Referansesystem
 
