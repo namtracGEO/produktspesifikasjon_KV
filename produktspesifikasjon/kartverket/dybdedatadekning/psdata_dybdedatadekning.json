@@ -115,12 +115,6 @@
         "level": "dataset",
         "levelDescription": "OGC API-Features fra Kartverket"
       }
-    },
-    {
-      "specificationScope": {
-        "scopeIdentification": "Datamodell fra UML dybdedata-1.0",
-        "level": "dataset"
-      }
     }
   ],
   "dataQualitySection": {
@@ -230,26 +224,7 @@
         "deliveryMedium": {
           "deliveryMediumName": "GeoPackage: datamodell-fra-ogc-api-features",
           "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_mal/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features.gpkg",
-            "serviceProperty": {
-              "type": "Fil",
-              "value": "Nedlasting"
-            }
-          }
-        },
-        "deliveryFormat": [
-          {
-            "formatName": "GPKG"
-          }
-        ]
-      }
-    },
-    {
-      "delivery": {
-        "deliveryMedium": {
-          "deliveryMediumName": "GeoPackage: datamodell-fra-uml-dybdedata-1-0",
-          "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_mal/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell-fra-uml-dybdedata-1-0/datamodell-fra-uml-dybdedata-1-0.gpkg",
+            "serviceEndpoint": "https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_KV/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features.gpkg",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -298,17 +273,17 @@
     "om_produktet": 274,
     "formaal": 13,
     "bruksomraade": 85,
-    "omfang": 38,
+    "omfang": 33,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 42,
     "datafangst_og_produksjon": 52,
     "vedlikehold": 3,
     "presentasjon": 0,
-    "leveranse": 47,
+    "leveranse": 41,
     "metadata": 15,
     "tilleggsinformasjon": 4,
-    "datamodell": 4539
+    "datamodell": 92
   },
   "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }
