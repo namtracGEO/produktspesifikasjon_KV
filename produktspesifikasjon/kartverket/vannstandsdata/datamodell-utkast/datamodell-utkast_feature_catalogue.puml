@@ -48,8 +48,8 @@ package "Objekttyper" {
     + posisjon [1] : GM_Point
     + tidspunkt [1] : Date
     + vannstand [1] : Real
-    + datatype [1] : CharacterString
-    + referansenivå [1] : CharacterString
+    + datatype [1] : Vannstandstype
+    + referansenivå [1] : Referansenivå
   }
 
   class Identifikasjon <<dataType>> {
