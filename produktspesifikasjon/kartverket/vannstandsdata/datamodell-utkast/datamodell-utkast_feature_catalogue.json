@@ -133,7 +133,7 @@
       },
       {
         "name": "datatype",
-        "type": "CharacterString",
+        "type": "Vannstandstype",
         "description": "Hva slags verdi det er.",
         "cardinality": "1",
         "valueDomain": {
@@ -164,7 +164,7 @@
       },
       {
         "name": "referansenivå",
-        "type": "CharacterString",
+        "type": "Referansenivå",
         "description": "Høydereferansen verdien er oppgitt mot.",
         "cardinality": "1",
         "valueDomain": {

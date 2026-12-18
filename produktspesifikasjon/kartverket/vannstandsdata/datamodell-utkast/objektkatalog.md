@@ -199,13 +199,13 @@ Egenskaper
     <tr>
       <td>datatype</td>
       <td>Hva slags verdi det er.</td>
-      <td><a href="#kodeliste-characterstring">Character<wbr />String</a><br />(kodeliste)</td>
+      <td><a href="#kodeliste-vannstandstype">Vannstandstype</a><br />(kodeliste)</td>
       <td>1</td>
     </tr>
     <tr>
       <td>referansenivå</td>
       <td>Høydereferansen verdien er oppgitt mot.</td>
-      <td><a href="#kodeliste-characterstring">Character<wbr />String</a><br />(kodeliste)</td>
+      <td><a href="#kodeliste-referansenivå">Referansenivå</a><br />(kodeliste)</td>
       <td>1</td>
     </tr>
     <tr class="inherited-from">
@@ -263,7 +263,7 @@ Fellesegenskaper
 
 ### Kodelister
 
-#### <a id="kodeliste-characterstring"></a>«CodeList» CharacterString
+#### <a id="kodeliste-vannstandstype"></a>«CodeList» Vannstandstype
 
 **Definisjon:** Kodeliste (utkast) – fagperson må bekrefte verdiene.
 
@@ -298,6 +298,24 @@ Koder
       <td></td>
       <td></td>
     </tr>
+  </tbody>
+</table>
+
+#### <a id="kodeliste-referansenivå"></a>«CodeList» Referansenivå
+
+**Definisjon:** Kodeliste (utkast) – fagperson må bekrefte verdiene.
+
+Koder
+
+<table class="code-list-table">
+  <thead>
+    <tr>
+      <th>Kodenavn:</th>
+      <th>Definisjon:</th>
+      <th>Kodeverdi:</th>
+    </tr>
+  </thead>
+  <tbody>
     <tr>
       <td>sjøkartnull (LAT)</td>
       <td></td>
