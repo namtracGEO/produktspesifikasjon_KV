@@ -30,20 +30,36 @@ skinparam stereotypeCFontColor #2D201A
 
 package "Objekttyper" {
 
+  abstract class Fellesegenskaper <<featureType>> {
+    + identifikasjon [1] : Identifikasjon
+    + datafangstdato [1] : Date
+    + gyldigFra [0..1] : Date
+    + gyldigTil [0..1] : Date
+  }
+
   class Vannstandsstasjon <<featureType>> {
-    + posisjon [1] : Punkt
+    + posisjon [1] : GM_Point
     + stasjonskode [1] : CharacterString
     + stasjonsnavn [1] : CharacterString
     + idriftsatt [0..1] : Date
   }
 
   class Vannstandsverdi <<featureType>> {
-    + posisjon [1] : Punkt
+    + posisjon [1] : GM_Point
     + tidspunkt [1] : Date
     + vannstand [1] : Real
     + datatype [1] : CharacterString
     + referansenivå [1] : CharacterString
   }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
 }
+
+  Fellesegenskaper <|-- Vannstandsstasjon
+  Fellesegenskaper <|-- Vannstandsverdi
 
 @enduml
