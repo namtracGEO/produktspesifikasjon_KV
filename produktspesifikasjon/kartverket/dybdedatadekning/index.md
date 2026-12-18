@@ -74,25 +74,25 @@ Datasettet kan også benyttes til kart, presentasjoner, ulike analyser eller som
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
-### Datamodell fra OGC API - Features
+### Datamodell
 
 **Nivå**: dataset
 
-**Nivåbeskrivelse**: OGC API-Features fra Kartverket
+**Nivåbeskrivelse**: Datamodell laget fra OGC API-tjenesten (https://hybasapi.atgcp1-prod.kartverket.cloud,
 
 ## Datainnhold og struktur
 
 
 
-### Datamodell - Datamodell fra OGC API - Features
+### Datamodell - Datamodell
 
 
 
-<a href="datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features_feature_catalogue.png" alt="Datamodell Datamodell fra OGC API - Features" style="max-width: 100%; height: auto;" /></a>
+<a href="datamodell/datamodell_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell/datamodell_feature_catalogue.png" alt="Datamodell Datamodell" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "Datamodell fra OGC API - Features" (diagram per pakke og objektkatalog)](datamodell-fra-ogc-api-features/objektkatalog.html)
+➡️ [Se full datamodell for omfang "Datamodell" (diagram per pakke og objektkatalog)](datamodell/objektkatalog.html)
 
 ## Datakvalitet
 
@@ -124,7 +124,7 @@ Datasettet tar utgangspunkt i Kartverkets oversikt over dekning sjømålte områ
 | --- | --- | --- | --- | --- |
 | OGC API-Features | [Lenke](https://hybasapi.atgcp1-prod.kartverket.cloud/) | OGC:API-Features | GeoJSON | landsfiler |
 | WMS-tjeneste | [Lenke](https://survey.kartverket.no/?service=WMS&request=GetCapabilities) | OGC:WMS | WMS, [{}] | landsfiler |
-| GeoPackage: datamodell-fra-ogc-api-features | [Lenke](https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_KV/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features.gpkg) | Nedlasting | GPKG |  |
+| GeoPackage: datamodell | [Lenke](https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_KV/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell/datamodell.gpkg) | Nedlasting | GPKG |  |
 
 ## Metadata
 

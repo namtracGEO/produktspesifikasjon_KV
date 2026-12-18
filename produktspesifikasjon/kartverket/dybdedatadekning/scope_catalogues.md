@@ -1,9 +1,9 @@
-### Datamodell - Datamodell fra OGC API - Features
+### Datamodell - Datamodell
 
 
 
-<a href="datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features_feature_catalogue.png" alt="Datamodell Datamodell fra OGC API - Features" style="max-width: 100%; height: auto;" /></a>
+<a href="datamodell/datamodell_feature_catalogue.png" title="Klikk for stor visning"><img src="datamodell/datamodell_feature_catalogue.png" alt="Datamodell Datamodell" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "Datamodell fra OGC API - Features" (diagram per pakke og objektkatalog)](datamodell-fra-ogc-api-features/objektkatalog.html)
+➡️ [Se full datamodell for omfang "Datamodell" (diagram per pakke og objektkatalog)](datamodell/objektkatalog.html)
