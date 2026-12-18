@@ -380,35 +380,35 @@
       {
         "name": "datakvalitet",
         "type": "Datakvalitetsklasse",
-        "description": "Samlet kvalitetsklasse for målingen (1–4).",
+        "description": "Datakvalitetskategori for sjømålingen, fra 1 (best) til 4 (dårligst).",
         "cardinality": "0..1",
         "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026); Kilde: Kartverket, hjelpesiden for Dekningsgrad (styrhuset), 18.12.2026.",
           "tjenestefelt": "data_quality"
         },
         "valueDomain": {
           "kind": "codelist",
-          "definition": "Samlet kvalitetsklasse for målingen (feltet data_quality). Tjenesten har verdiene 1–4. Hva klassene betyr, må fylles inn av fagperson.",
+          "definition": "Datakvalitetskategorier fra 1 (best) til 4 (dårligst). Kilde: Kartverket, hjelpesiden for Dekningsgrad (styrhuset), 18.12.2026.",
           "listedValues": [
             {
               "value": "klasse1",
               "label": "1",
-              "definition": ""
+              "definition": "Moderne multistråle: data samlet inn med det som regnes som moderne multistråleekkolodd etter dagens (2025) standard. Beste kategori."
             },
             {
               "value": "klasse2",
               "label": "2",
-              "definition": ""
+              "definition": "Relativt gode dybdedata samlet inn med forrige generasjons multistråleekkolodd. Vanligvis mer støy og hull enn kategori 1, og mangler gode reflektivitetsdata."
             },
             {
               "value": "klasse3",
               "label": "3",
-              "definition": ""
+              "definition": "Eldre multistråle: data samlet inn med eldre typer multistråleekkolodd, vanligvis før år 2000. Tynnere dekning med mye støy og hull, ingen reflektivitetsdata."
             },
             {
               "value": "klasse4",
               "label": "4",
-              "definition": ""
+              "definition": "Data samlet inn med enkeltstråleekkolodd (ikke arealdekkende), crowdsourcing eller andre metoder av lav kvalitet. Dårligste kategori."
             }
           ]
         }
