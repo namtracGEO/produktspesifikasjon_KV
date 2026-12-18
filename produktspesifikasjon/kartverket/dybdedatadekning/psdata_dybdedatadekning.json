@@ -111,9 +111,9 @@
     },
     {
       "specificationScope": {
-        "scopeIdentification": "Datamodell fra OGC API - Features",
+        "scopeIdentification": "Datamodell",
         "level": "dataset",
-        "levelDescription": "OGC API-Features fra Kartverket"
+        "levelDescription": "Datamodell laget fra OGC API-tjenesten (https://hybasapi.atgcp1-prod.kartverket.cloud,"
       }
     }
   ],
@@ -222,9 +222,9 @@
     {
       "delivery": {
         "deliveryMedium": {
-          "deliveryMediumName": "GeoPackage: datamodell-fra-ogc-api-features",
+          "deliveryMediumName": "GeoPackage: datamodell",
           "deliveryService": {
-            "serviceEndpoint": "https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_KV/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell-fra-ogc-api-features/datamodell-fra-ogc-api-features.gpkg",
+            "serviceEndpoint": "https://raw.githubusercontent.com/namtracGEO/produktspesifikasjon_KV/main/produktspesifikasjon/kartverket/dybdedatadekning/datamodell/datamodell.gpkg",
             "serviceProperty": {
               "type": "Fil",
               "value": "Nedlasting"
@@ -273,7 +273,7 @@
     "om_produktet": 274,
     "formaal": 13,
     "bruksomraade": 85,
-    "omfang": 33,
+    "omfang": 30,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 42,
@@ -283,7 +283,7 @@
     "leveranse": 41,
     "metadata": 15,
     "tilleggsinformasjon": 4,
-    "datamodell": 92
+    "datamodell": 1369
   },
   "specificationContact": "Kartverket, [kundesenter@kartverket.no](mailto:kundesenter@kartverket.no)"
 }

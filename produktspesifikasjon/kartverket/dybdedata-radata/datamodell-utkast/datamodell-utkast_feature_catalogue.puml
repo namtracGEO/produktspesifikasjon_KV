@@ -38,23 +38,31 @@ package "Objekttyper" {
   }
 
   class "Sjømåling" as Sj_m_ling <<featureType>> {
-    + område [1] : GM_Surface
+    + område [1] : GM_MultiSurface
     + sjømålingId [1] : CharacterString
-    + år [1] : Integer
-    + startdato [0..1] : Date
-    + sluttdato [0..1] : Date
-    + målemetode [0..1] : CharacterString
-    + oppløsning [0..1] : CharacterString
     + dataeier [0..1] : CharacterString
     + finansiør [0..1] : CharacterString
-    + kvalitetsspesifikasjon [0..1] : CharacterString
+    + år [0..1] : Integer
+    + startdato [0..1] : Date
+    + sluttdato [0..1] : Date
+    + målemetode [0..1] : Målemetode
+    + dybdemåler [0..1] : CharacterString
+    + loggetBakspredning [1] : Boolean
+    + loggetVannsøyle [1] : Boolean
+    + modellert [1] : Boolean
+    + oppløsning [0..1] : Real
+    + måloppløsning [0..1] : Real
+    + kvalitetskrav [0..1] : Kvalitetskrav
+    + datakvalitet [0..1] : Datakvalitetsklasse
+    + totaltAreal [1] : Real
+    + normalisertAreal [0..1] : Real
   }
 
   class "Dybdemåling" as Dybdem_ling <<featureType>> {
     + posisjon [1] : GM_Point
     + dybde [1] : Real
     + sjømålingId [0..1] : CharacterString
-    + vertikalReferanse [1] : CharacterString
+    + vertikalReferanse [1] : VertikalReferanse
   }
 
   class Identifikasjon <<dataType>> {

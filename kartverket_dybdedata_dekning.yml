@@ -4,7 +4,10 @@ product_slug: dybdedatadekning
 updated: '2026-10-20'
 outputs: geopackage
 scopes:
-- name: Datamodell fra OGC API - Features
-  url: https://hybasapi.atgcp1-prod.kartverket.cloud/collections?f=json
-  generator: ogc_feature_api
-  description: OGC API-Features fra Kartverket
+- name: Datamodell
+  url: inputs/dybdedatadekning/datamodell.feature_types.json
+  generator: custom
+  description: Datamodell laget fra OGC API-tjenesten (https://hybasapi.atgcp1-prod.kartverket.cloud,
+    samling surveys), med norske navn, definisjoner og kodelister ut fra verdiene
+    i tjenesten. Feltnavnet i tjenesten står i «tjenestefelt». Må kontrolleres av
+    fagperson.

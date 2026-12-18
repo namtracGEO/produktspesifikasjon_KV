@@ -55,97 +55,382 @@
   },
   {
     "name": "Sjømåling",
-    "description": "Én oppmåling (survey) av havbunnen, med område og opplysninger om målingen. Samme opplysninger som i Dybdedata – dekning.\n\nUTKAST: forslag. Må kontrolleres av fagperson.",
+    "description": "Område som er dybdemålt i én oppmåling (survey), med opplysninger om når, hvordan og av hvem målingen er gjort. Samme objekttype som i Dybdedata – dekning. Tjenesten hadde 6 237 sjømålinger 18.12.2026, fra 1900 til 2026.\n\nUTKAST: laget fra OGC API-tjenesten. Definisjonene må kontrolleres av fagperson.",
     "attributes": [
       {
         "name": "område",
-        "type": "GM_Surface",
-        "description": "Området som er målt.",
+        "type": "GM_MultiSurface",
+        "description": "Området som er målt. Tjenesten leverer Polygon (4 497) og MultiPolygon (1 740).",
         "cardinality": "1",
         "taggedValues": {
-          "kilde": "forslag"
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "geometry"
         }
       },
       {
         "name": "sjømålingId",
         "type": "CharacterString",
-        "description": "Identifikator for oppmålingen (survey_id).",
+        "description": "Unik identifikator for oppmålingen (UUID). Brukes for å koble dekning og rådata.",
         "cardinality": "1",
         "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)",
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
           "tjenestefelt": "survey_id"
-        }
-      },
-      {
-        "name": "år",
-        "type": "Integer",
-        "description": "Året oppmålingen ble gjort (year).",
-        "cardinality": "1",
-        "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)"
-        }
-      },
-      {
-        "name": "startdato",
-        "type": "Date",
-        "description": "Første dag med måling (date_start).",
-        "cardinality": "0..1",
-        "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)"
-        }
-      },
-      {
-        "name": "sluttdato",
-        "type": "Date",
-        "description": "Siste dag med måling (date_end).",
-        "cardinality": "0..1",
-        "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)"
-        }
-      },
-      {
-        "name": "målemetode",
-        "type": "CharacterString",
-        "description": "Hvordan dybden er målt, for eksempel multistråle (survey_method).",
-        "cardinality": "0..1",
-        "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)"
-        }
-      },
-      {
-        "name": "oppløsning",
-        "type": "CharacterString",
-        "description": "Oppløsningen i dataene (resolution).",
-        "cardinality": "0..1",
-        "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)"
         }
       },
       {
         "name": "dataeier",
         "type": "CharacterString",
-        "description": "Hvem som eier dataene (data_owner).",
+        "description": "Virksomheten som eier dataene, for eksempel Kartverket, Kystverket, en havn eller en kommune. 150 ulike eiere i tjenesten.",
         "cardinality": "0..1",
         "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)"
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "data_owner"
         }
       },
       {
         "name": "finansiør",
         "type": "CharacterString",
-        "description": "Hvem som har betalt for målingen (financier).",
+        "description": "Hvem som har betalt for målingen. Tjenesten bruker i dag bare verdien «Mareano» (856 sjømålinger); tom ellers.",
         "cardinality": "0..1",
         "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)"
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "financier"
         }
       },
       {
-        "name": "kvalitetsspesifikasjon",
-        "type": "CharacterString",
-        "description": "Hvilken kvalitetsstandard målingen følger (quality_specification).",
+        "name": "år",
+        "type": "Integer",
+        "description": "Året målingen ble gjort.",
         "cardinality": "0..1",
         "taggedValues": {
-          "kilde": "tjenesten (OGC API hybasapi, samling surveys)"
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "year"
+        }
+      },
+      {
+        "name": "startdato",
+        "type": "Date",
+        "description": "Første dag med måling.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "date_start"
+        }
+      },
+      {
+        "name": "sluttdato",
+        "type": "Date",
+        "description": "Siste dag med måling.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "date_end"
+        }
+      },
+      {
+        "name": "målemetode",
+        "type": "Målemetode",
+        "description": "Hvordan dybden er målt.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "survey_method"
+        },
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Hvordan dybden er målt. Verdiene er de som finnes i tjenesten (feltet survey_method).",
+          "listedValues": [
+            {
+              "value": "multistråle",
+              "label": "multibeam",
+              "definition": "Multistråleekkolodd: mange stråler måler en bred stripe av bunnen samtidig. Gir full dekning."
+            },
+            {
+              "value": "enkeltstråleMedGrunnesøk",
+              "label": "single beam with shoals",
+              "definition": "Enkeltstråleekkolodd langs linjer, supplert med leting etter grunner mellom linjene. Må bekreftes av fagperson."
+            },
+            {
+              "value": "enkeltstråle",
+              "label": "single beam",
+              "definition": "Enkeltstråleekkolodd: én dybde rett under fartøyet, målt langs linjer."
+            },
+            {
+              "value": "laser",
+              "label": "laser",
+              "definition": "Laser (lidar) fra fly, brukes på grunt vann."
+            },
+            {
+              "value": "loddesnor",
+              "label": "lead line",
+              "definition": "Manuell måling med lodd i snor."
+            },
+            {
+              "value": "motorisertLoddesnor",
+              "label": "motorized lead line",
+              "definition": "Lodd i snor med motorvinsj. Må bekreftes av fagperson."
+            },
+            {
+              "value": "annet",
+              "label": "other",
+              "definition": "Annen målemetode."
+            },
+            {
+              "value": "udefinert",
+              "label": "undefined",
+              "definition": "Målemetoden er ikke oppgitt."
+            }
+          ]
+        }
+      },
+      {
+        "name": "dybdemåler",
+        "type": "CharacterString",
+        "description": "Instrumentet som er brukt, for eksempel ekkolodd av typen EM 2040 eller håndlodd. 43 ulike verdier i tjenesten.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "depth_sensor"
+        }
+      },
+      {
+        "name": "loggetBakspredning",
+        "type": "Boolean",
+        "description": "Om styrken på lydekkoet fra bunnen (bakspredning, backscatter) er lagret. Bakspredning sier noe om bunntypen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "logged_backscatter"
+        }
+      },
+      {
+        "name": "loggetVannsøyle",
+        "type": "Boolean",
+        "description": "Om ekkoet fra hele vannsøylen er lagret, ikke bare fra bunnen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "logged_water_column"
+        }
+      },
+      {
+        "name": "modellert",
+        "type": "Boolean",
+        "description": "Om det er laget en terrengmodell (rutenett) av målingen.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "modeled"
+        }
+      },
+      {
+        "name": "oppløsning",
+        "type": "Real",
+        "description": "Rutestørrelse i meter for terrengmodellen av målingen (0,25–50 m). Tom når det ikke er laget modell.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "resolution",
+          "uom": "m",
+          "merknad": "Tjenesten leverer verdien som tekst."
+        }
+      },
+      {
+        "name": "måloppløsning",
+        "type": "Real",
+        "description": "Oppløsningen målingen var planlagt for (target_resolution). Enhet må bekreftes. Må bekreftes av fagperson.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "target_resolution",
+          "merknad": "Tjenesten leverer verdien som tekst."
+        }
+      },
+      {
+        "name": "kvalitetskrav",
+        "type": "Kvalitetskrav",
+        "description": "Hvilket kvalitetskrav målingen er gjort etter.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "quality_specification"
+        },
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Hvilket kvalitetskrav (standard og klasse) målingen er gjort etter. Verdiene er de som finnes i tjenesten (feltet quality_specification). S-44 er IHO sin standard for sjømåling; NHS er Kartverkets egne krav (Norwegian Hydrographic Service). Må bekreftes av fagperson.",
+          "listedValues": [
+            {
+              "value": "s44Special",
+              "label": "S-44 special",
+              "definition": "IHO S-44, klasse Special Order: strengeste krav, for områder med liten klaring under kjøl."
+            },
+            {
+              "value": "s44Klasse1",
+              "label": "S-44 1",
+              "definition": "IHO S-44, klasse 1 (eldre utgave). Må bekreftes av fagperson."
+            },
+            {
+              "value": "s44Klasse2",
+              "label": "S-44 2",
+              "definition": "IHO S-44, klasse 2 (eldre utgave). Må bekreftes av fagperson."
+            },
+            {
+              "value": "s44Klasse3",
+              "label": "S-44 3",
+              "definition": "IHO S-44, klasse 3 (eldre utgave). Må bekreftes av fagperson."
+            },
+            {
+              "value": "s44Klasse4",
+              "label": "S-44 4",
+              "definition": "IHO S-44, klasse 4. Må bekreftes av fagperson."
+            },
+            {
+              "value": "s44Utg5Klasse1a",
+              "label": "S-44 5E 1a",
+              "definition": "IHO S-44 5. utgave (2008), Order 1a: full dekning der grunner kan være en fare for skipsfarten."
+            },
+            {
+              "value": "s44Utg5Klasse1b",
+              "label": "S-44 5E 1b",
+              "definition": "IHO S-44 5. utgave (2008), Order 1b: som 1a, men uten krav om full dekning."
+            },
+            {
+              "value": "s44Utg5Klasse2",
+              "label": "S-44 5E 2",
+              "definition": "IHO S-44 5. utgave (2008), Order 2: områder dypere enn 100 m."
+            },
+            {
+              "value": "nhsGenerell",
+              "label": "NHS general",
+              "definition": "Kartverkets generelle krav til sjømåling. Må bekreftes av fagperson."
+            },
+            {
+              "value": "nhsHavnOgLed",
+              "label": "NHS harbor and fairway",
+              "definition": "Kartverkets krav for havner og farleder. Må bekreftes av fagperson."
+            },
+            {
+              "value": "nhsKaiOgSpesial",
+              "label": "NHS quay and special",
+              "definition": "Kartverkets krav for kaiområder og spesielle formål. Må bekreftes av fagperson."
+            },
+            {
+              "value": "nhsDetaljert",
+              "label": "NHS detailed",
+              "definition": "Kartverkets krav for detaljert måling. Må bekreftes av fagperson."
+            },
+            {
+              "value": "nhsMareano",
+              "label": "NHS MAREANO",
+              "definition": "Kartverkets krav for Mareano-kartlegging. Må bekreftes av fagperson."
+            },
+            {
+              "value": "nhsMarineGrunnkart",
+              "label": "NHS Marine Basemaps",
+              "definition": "Kartverkets krav for marine grunnkart. Må bekreftes av fagperson."
+            },
+            {
+              "value": "nhsMarineGrunnkartLidar",
+              "label": "NHS Marine Basemaps LIDAR",
+              "definition": "Kartverkets krav for marine grunnkart målt med laser. Må bekreftes av fagperson."
+            },
+            {
+              "value": "vitenskapeligBatymetri",
+              "label": "Scientific Bathymetry",
+              "definition": "Måling gjort for forskning. Må bekreftes av fagperson."
+            },
+            {
+              "value": "crowdsourcet",
+              "label": "Crowdsourced Bathymetry",
+              "definition": "Dybdedata samlet inn av frivillige fartøy (crowdsourcing)."
+            },
+            {
+              "value": "olex",
+              "label": "OLEX",
+              "definition": "Data fra kartplottersystemet Olex. Må bekreftes av fagperson."
+            },
+            {
+              "value": "detaljertIkkeNavigasjon",
+              "label": "Detailed non-navigation",
+              "definition": "Detaljert måling som ikke er ment for navigasjon. Må bekreftes av fagperson."
+            },
+            {
+              "value": "ingenKvalitetskontroll",
+              "label": "No quality control",
+              "definition": "Dataene er ikke kvalitetskontrollert."
+            },
+            {
+              "value": "annet",
+              "label": "Other",
+              "definition": "Annet kvalitetskrav."
+            },
+            {
+              "value": "manglerInformasjon",
+              "label": "Missing information",
+              "definition": "Kvalitetskravet er ikke kjent."
+            },
+            {
+              "value": "udefinert",
+              "label": "undefined",
+              "definition": "Kvalitetskravet er ikke oppgitt."
+            }
+          ]
+        }
+      },
+      {
+        "name": "datakvalitet",
+        "type": "Datakvalitetsklasse",
+        "description": "Datakvalitetskategori for sjømålingen, fra 1 (best) til 4 (dårligst).",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026); Kilde: Kartverket, hjelpesiden for Dekningsgrad (styrhuset), 18.12.2026.",
+          "tjenestefelt": "data_quality"
+        },
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "Datakvalitetskategorier fra 1 (best) til 4 (dårligst). Kilde: Kartverket, hjelpesiden for Dekningsgrad (styrhuset), 18.12.2026.",
+          "listedValues": [
+            {
+              "value": "klasse1",
+              "label": "1",
+              "definition": "Moderne multistråle: data samlet inn med det som regnes som moderne multistråleekkolodd etter dagens (2025) standard. Beste kategori."
+            },
+            {
+              "value": "klasse2",
+              "label": "2",
+              "definition": "Relativt gode dybdedata samlet inn med forrige generasjons multistråleekkolodd. Vanligvis mer støy og hull enn kategori 1, og mangler gode reflektivitetsdata."
+            },
+            {
+              "value": "klasse3",
+              "label": "3",
+              "definition": "Eldre multistråle: data samlet inn med eldre typer multistråleekkolodd, vanligvis før år 2000. Tynnere dekning med mye støy og hull, ingen reflektivitetsdata."
+            },
+            {
+              "value": "klasse4",
+              "label": "4",
+              "definition": "Data samlet inn med enkeltstråleekkolodd (ikke arealdekkende), crowdsourcing eller andre metoder av lav kvalitet. Dårligste kategori."
+            }
+          ]
+        }
+      },
+      {
+        "name": "totaltAreal",
+        "type": "Real",
+        "description": "Målt areal. Enhet må bekreftes (verdiene spenner fra 0 til over 240 millioner). Må bekreftes av fagperson.",
+        "cardinality": "1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "total_area"
+        }
+      },
+      {
+        "name": "normalisertAreal",
+        "type": "Real",
+        "description": "Areal omregnet til en felles standard. Hva normaliseringen går ut på, må forklares. Må bekreftes av fagperson.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "kilde": "tjenesten (OGC API hybasapi, samling surveys, lest 18.12.2026)",
+          "tjenestefelt": "normalised_area"
         }
       }
     ],
@@ -188,7 +473,7 @@
       },
       {
         "name": "vertikalReferanse",
-        "type": "CharacterString",
+        "type": "VertikalReferanse",
         "description": "Vertikalt referansenivå.",
         "cardinality": "1",
         "taggedValues": {
